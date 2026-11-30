@@ -1,9 +1,11 @@
-[2026-11-30 01:12:38] [INFO] No open positions to check.
-[2026-11-30 01:12:38] [INFO] SCAN MODE
-[2026-11-30 01:12:38] [INFO] ──────────────────────────────────────────────────
-[2026-11-30 01:12:38] [INFO] Session: ASIAN | Pairs: USDJPY, XAUUSD
-[2026-11-30 01:12:38] [INFO]   Fetching USDJPY...
-[2026-11-30 01:12:39] [INFO]   Fetching XAUUSD...
-[2026-11-30 01:12:40] [INFO] 
+[2026-11-30 09:58:43] [INFO] No open positions to check.
+[2026-11-30 09:58:44] [INFO] SCAN MODE
+[2026-11-30 09:58:44] [INFO] ──────────────────────────────────────────────────
+[2026-11-30 09:58:44] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
+[2026-11-30 09:58:44] [INFO]   Fetching EURUSD...
+[2026-11-30 09:58:44] [INFO]   Fetching GBPUSD...
+[2026-11-30 09:58:45] [INFO]   Fetching XAUUSD...
+[2026-11-30 09:58:47] [INFO]   Fetching EURJPY...
+[2026-11-30 09:58:48] [INFO] 
 Signals found: 0
-[2026-11-30 01:12:40] [INFO] No signals this scan — market conditions not met
+[2026-11-30 09:58:48] [INFO] No signals this scan — market conditions not met
