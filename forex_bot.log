@@ -1,7 +1,14 @@
-[2026-11-30 23:18:34] [INFO] No open positions to check.
-[2026-11-30 23:18:34] [INFO] SCAN MODE
-[2026-11-30 23:18:34] [INFO] ──────────────────────────────────────────────────
-[2026-11-30 23:18:34] [INFO] Dead zone (22:00-00:00 UTC) — paused
-[2026-11-30 23:18:34] [INFO] 
-Signals found: 0
-[2026-11-30 23:18:34] [INFO] No signals this scan — market conditions not met
+[2026-12-01 11:57:34] [INFO] No open positions to check.
+[2026-12-01 11:57:34] [INFO] SCAN MODE
+[2026-12-01 11:57:34] [INFO] ──────────────────────────────────────────────────
+[2026-12-01 11:57:34] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
+[2026-12-01 11:57:34] [INFO]   Fetching EURUSD...
+[2026-12-01 11:57:36] [INFO]   Fetching GBPUSD...
+[2026-12-01 11:57:37] [INFO]   Fetching XAUUSD...
+[2026-12-01 11:57:38] [INFO]   Fetching EURJPY...
+[2026-12-01 11:57:39] [INFO] 
+Signals found: 1
+[2026-12-01 11:57:39] [INFO] 
+  ▶ S5_momentum     GBPUSD   SELL @ 1.30693
+[2026-12-01 11:57:39] [INFO]     SL:6p | TP1:9p | TP2:18p | TP3:26p | RR:1.6:1 | Conf:73%
+[2026-12-01 11:57:39] [INFO]     H1 body 97% | EMA dist 2.3p
