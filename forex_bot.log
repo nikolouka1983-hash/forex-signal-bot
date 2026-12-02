@@ -1,14 +1,14 @@
-[2026-12-01 11:57:34] [INFO] No open positions to check.
-[2026-12-01 11:57:34] [INFO] SCAN MODE
-[2026-12-01 11:57:34] [INFO] ──────────────────────────────────────────────────
-[2026-12-01 11:57:34] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
-[2026-12-01 11:57:34] [INFO]   Fetching EURUSD...
-[2026-12-01 11:57:36] [INFO]   Fetching GBPUSD...
-[2026-12-01 11:57:37] [INFO]   Fetching XAUUSD...
-[2026-12-01 11:57:38] [INFO]   Fetching EURJPY...
-[2026-12-01 11:57:39] [INFO] 
+[2026-12-02 10:41:45] [INFO] No open positions to check.
+[2026-12-02 10:41:45] [INFO] SCAN MODE
+[2026-12-02 10:41:45] [INFO] ──────────────────────────────────────────────────
+[2026-12-02 10:41:45] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
+[2026-12-02 10:41:45] [INFO]   Fetching EURUSD...
+[2026-12-02 10:41:46] [INFO]   Fetching GBPUSD...
+[2026-12-02 10:41:48] [INFO]   Fetching XAUUSD...
+[2026-12-02 10:41:49] [INFO]   Fetching EURJPY...
+[2026-12-02 10:41:50] [INFO] 
 Signals found: 1
-[2026-12-01 11:57:39] [INFO] 
-  ▶ S5_momentum     GBPUSD   SELL @ 1.30693
-[2026-12-01 11:57:39] [INFO]     SL:6p | TP1:9p | TP2:18p | TP3:26p | RR:1.6:1 | Conf:73%
-[2026-12-01 11:57:39] [INFO]     H1 body 97% | EMA dist 2.3p
+[2026-12-02 10:41:50] [INFO] 
+  ▶ S2_mean_rev     EURJPY   SELL @ 175.25200
+[2026-12-02 10:41:50] [INFO]     SL:20p | TP1:33p | TP2:80p | TP3:87p | RR:1.6:1 | Conf:75%
+[2026-12-02 10:41:50] [INFO]     RSI 82 | BB 85%
