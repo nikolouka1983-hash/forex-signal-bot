@@ -1,7 +1,11 @@
-[2026-12-04 23:55:49] [INFO] No open positions to check.
-[2026-12-04 23:55:50] [INFO] SCAN MODE
-[2026-12-04 23:55:50] [INFO] ──────────────────────────────────────────────────
-[2026-12-04 23:55:50] [INFO] Dead zone (22:00-00:00 UTC) — paused
-[2026-12-04 23:55:50] [INFO] 
+[2026-12-05 07:24:54] [INFO] No open positions to check.
+[2026-12-05 07:24:54] [INFO] SCAN MODE
+[2026-12-05 07:24:54] [INFO] ──────────────────────────────────────────────────
+[2026-12-05 07:24:54] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
+[2026-12-05 07:24:54] [INFO]   Fetching EURUSD...
+[2026-12-05 07:24:56] [INFO]   Fetching GBPUSD...
+[2026-12-05 07:24:57] [INFO]   Fetching XAUUSD...
+[2026-12-05 07:24:58] [INFO]   Fetching EURJPY...
+[2026-12-05 07:25:00] [INFO] 
 Signals found: 0
-[2026-12-04 23:55:50] [INFO] No signals this scan — market conditions not met
+[2026-12-05 07:25:00] [INFO] No signals this scan — market conditions not met
