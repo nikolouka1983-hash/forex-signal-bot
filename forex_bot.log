@@ -1,13 +1,14 @@
-[2026-12-16 00:25:22] [INFO] No open positions to check.
-[2026-12-16 00:25:22] [INFO] SCAN MODE
-[2026-12-16 00:25:22] [INFO] ──────────────────────────────────────────────────
-[2026-12-16 00:25:22] [INFO] Session: ASIAN | Pairs: USDJPY, XAUUSD
-[2026-12-16 00:25:22] [INFO]   Fetching USDJPY...
-[2026-12-16 00:25:23] [INFO]   Fetching XAUUSD...
-[2026-12-16 00:25:25] [INFO]   Skipping duplicate XAUUSD BUY (S4_asian) — already signalled in last 4h
-[2026-12-16 00:25:25] [INFO] 
+[2026-12-16 11:53:35] [INFO] No open positions to check.
+[2026-12-16 11:53:35] [INFO] SCAN MODE
+[2026-12-16 11:53:35] [INFO] ──────────────────────────────────────────────────
+[2026-12-16 11:53:35] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
+[2026-12-16 11:53:35] [INFO]   Fetching EURUSD...
+[2026-12-16 11:53:37] [INFO]   Fetching GBPUSD...
+[2026-12-16 11:53:38] [INFO]   Fetching XAUUSD...
+[2026-12-16 11:53:39] [INFO]   Fetching EURJPY...
+[2026-12-16 11:53:41] [INFO] 
 Signals found: 1
-[2026-12-16 00:25:25] [INFO] 
-  ▶ S2_mean_rev     XAUUSD   BUY  @ 3707.89990
-[2026-12-16 00:25:25] [INFO]     SL:463p | TP1:1788p | TP2:3767p | TP3:4039p | RR:3.9:1 | Conf:75%
-[2026-12-16 00:25:25] [INFO]     RSI 19 | BB 5%
+[2026-12-16 11:53:41] [INFO] 
+  ▶ S2_mean_rev     EURJPY   BUY  @ 173.36600
+[2026-12-16 11:53:41] [INFO]     SL:13p | TP1:35p | TP2:78p | TP3:83p | RR:2.7:1 | Conf:70%
+[2026-12-16 11:53:41] [INFO]     RSI 21 | BB 9%
