@@ -1,12 +1,11 @@
-[2026-12-17 01:45:00] [INFO] No open positions to check.
-[2026-12-17 01:45:00] [INFO] SCAN MODE
-[2026-12-17 01:45:00] [INFO] ──────────────────────────────────────────────────
-[2026-12-17 01:45:00] [INFO] Session: ASIAN | Pairs: USDJPY, XAUUSD
-[2026-12-17 01:45:00] [INFO]   Fetching USDJPY...
-[2026-12-17 01:45:02] [INFO]   Fetching XAUUSD...
-[2026-12-17 01:45:03] [INFO] 
-Signals found: 1
-[2026-12-17 01:45:03] [INFO] 
-  ▶ S2_mean_rev     USDJPY   BUY  @ 162.06700
-[2026-12-17 01:45:03] [INFO]     SL:6p | TP1:10p | TP2:23p | TP3:26p | RR:1.6:1 | Conf:75%
-[2026-12-17 01:45:03] [INFO]     RSI 11 | BB 13%
+[2026-12-17 07:49:08] [INFO] No open positions to check.
+[2026-12-17 07:49:08] [INFO] SCAN MODE
+[2026-12-17 07:49:08] [INFO] ──────────────────────────────────────────────────
+[2026-12-17 07:49:08] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
+[2026-12-17 07:49:08] [INFO]   Fetching EURUSD...
+[2026-12-17 07:49:10] [INFO]   Fetching GBPUSD...
+[2026-12-17 07:49:11] [INFO]   Fetching XAUUSD...
+[2026-12-17 07:49:13] [INFO]   Fetching EURJPY...
+[2026-12-17 07:49:14] [INFO] 
+Signals found: 0
+[2026-12-17 07:49:14] [INFO] No signals this scan — market conditions not met
