@@ -1,19 +1,7 @@
-[2026-12-18 15:07:18] [INFO] No open positions to check.
-[2026-12-18 15:07:18] [INFO] SCAN MODE
-[2026-12-18 15:07:18] [INFO] ──────────────────────────────────────────────────
-[2026-12-18 15:07:18] [INFO] Session: OVERLAP | Pairs: EURUSD, GBPUSD, XAUUSD, USDJPY, EURJPY
-[2026-12-18 15:07:18] [INFO]   Fetching EURUSD...
-[2026-12-18 15:07:19] [INFO]   Fetching GBPUSD...
-[2026-12-18 15:07:21] [INFO]   Fetching XAUUSD...
-[2026-12-18 15:07:23] [INFO]   Fetching USDJPY...
-[2026-12-18 15:07:24] [INFO]   Fetching EURJPY...
-[2026-12-18 15:07:25] [INFO] 
-Signals found: 2
-[2026-12-18 15:07:25] [INFO] 
-  ▶ S2_mean_rev     EURUSD   BUY  @ 1.06769
-[2026-12-18 15:07:25] [INFO]     SL:8p | TP1:27p | TP2:58p | TP3:61p | RR:3.4:1 | Conf:75%
-[2026-12-18 15:07:25] [INFO]     RSI 13 | BB 7%
-[2026-12-18 15:07:25] [INFO] 
-  ▶ S2_mean_rev     EURJPY   BUY  @ 172.62000
-[2026-12-18 15:07:25] [INFO]     SL:9p | TP1:26p | TP2:56p | TP3:61p | RR:3.0:1 | Conf:75%
-[2026-12-18 15:07:25] [INFO]     RSI 12 | BB 6%
+[2026-12-18 23:10:19] [INFO] No open positions to check.
+[2026-12-18 23:10:20] [INFO] SCAN MODE
+[2026-12-18 23:10:20] [INFO] ──────────────────────────────────────────────────
+[2026-12-18 23:10:20] [INFO] Dead zone (22:00-00:00 UTC) — paused
+[2026-12-18 23:10:20] [INFO] 
+Signals found: 0
+[2026-12-18 23:10:20] [INFO] No signals this scan — market conditions not met
