@@ -1,11 +1,19 @@
-[2026-12-22 08:11:07] [INFO] No open positions to check.
-[2026-12-22 08:11:08] [INFO] SCAN MODE
-[2026-12-22 08:11:08] [INFO] ──────────────────────────────────────────────────
-[2026-12-22 08:11:08] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
-[2026-12-22 08:11:08] [INFO]   Fetching EURUSD...
-[2026-12-22 08:11:09] [INFO]   Fetching GBPUSD...
-[2026-12-22 08:11:10] [INFO]   Fetching XAUUSD...
-[2026-12-22 08:11:11] [INFO]   Fetching EURJPY...
-[2026-12-22 08:11:13] [INFO] 
-Signals found: 0
-[2026-12-22 08:11:13] [INFO] No signals this scan — market conditions not met
+[2026-12-22 15:58:05] [INFO] No open positions to check.
+[2026-12-22 15:58:05] [INFO] SCAN MODE
+[2026-12-22 15:58:05] [INFO] ──────────────────────────────────────────────────
+[2026-12-22 15:58:05] [INFO] Session: OVERLAP | Pairs: EURUSD, GBPUSD, XAUUSD, USDJPY, EURJPY
+[2026-12-22 15:58:05] [INFO]   Fetching EURUSD...
+[2026-12-22 15:58:06] [INFO]   Fetching GBPUSD...
+[2026-12-22 15:58:08] [INFO]   Fetching XAUUSD...
+[2026-12-22 15:58:09] [INFO]   Fetching USDJPY...
+[2026-12-22 15:58:10] [INFO]   Fetching EURJPY...
+[2026-12-22 15:58:11] [INFO] 
+Signals found: 2
+[2026-12-22 15:58:11] [INFO] 
+  ▶ S5_momentum     EURUSD   SELL @ 1.07066
+[2026-12-22 15:58:11] [INFO]     SL:6p | TP1:12p | TP2:23p | TP3:35p | RR:2.0:1 | Conf:73%
+[2026-12-22 15:58:11] [INFO]     H1 body 73% | EMA dist 1.9p
+[2026-12-22 15:58:11] [INFO] 
+  ▶ S5_momentum     GBPUSD   SELL @ 1.27936
+[2026-12-22 15:58:11] [INFO]     SL:9p | TP1:14p | TP2:27p | TP3:41p | RR:1.5:1 | Conf:73%
+[2026-12-22 15:58:11] [INFO]     H1 body 72% | EMA dist 1.3p
