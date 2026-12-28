@@ -1,14 +1,7 @@
-[2026-12-28 12:15:00] [INFO] No open positions to check.
-[2026-12-28 12:15:00] [INFO] SCAN MODE
-[2026-12-28 12:15:00] [INFO] ──────────────────────────────────────────────────
-[2026-12-28 12:15:00] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
-[2026-12-28 12:15:00] [INFO]   Fetching EURUSD...
-[2026-12-28 12:15:01] [INFO]   Fetching GBPUSD...
-[2026-12-28 12:15:03] [INFO]   Fetching XAUUSD...
-[2026-12-28 12:15:04] [INFO]   Fetching EURJPY...
-[2026-12-28 12:15:05] [INFO] 
-Signals found: 1
-[2026-12-28 12:15:05] [INFO] 
-  ▶ S5_momentum     XAUUSD   BUY  @ 3612.80005
-[2026-12-28 12:15:05] [INFO]     SL:686p | TP1:1529p | TP2:3057p | TP3:4586p | RR:2.2:1 | Conf:73%
-[2026-12-28 12:15:05] [INFO]     H1 body 74% | EMA dist 55.7p
+[2026-12-28 22:44:27] [INFO] No open positions to check.
+[2026-12-28 22:44:27] [INFO] SCAN MODE
+[2026-12-28 22:44:27] [INFO] ──────────────────────────────────────────────────
+[2026-12-28 22:44:27] [INFO] Dead zone (22:00-00:00 UTC) — paused
+[2026-12-28 22:44:27] [INFO] 
+Signals found: 0
+[2026-12-28 22:44:27] [INFO] No signals this scan — market conditions not met
