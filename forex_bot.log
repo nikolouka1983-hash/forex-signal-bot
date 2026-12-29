@@ -1,7 +1,9 @@
-[2026-12-28 22:44:27] [INFO] No open positions to check.
-[2026-12-28 22:44:27] [INFO] SCAN MODE
-[2026-12-28 22:44:27] [INFO] ──────────────────────────────────────────────────
-[2026-12-28 22:44:27] [INFO] Dead zone (22:00-00:00 UTC) — paused
-[2026-12-28 22:44:27] [INFO] 
+[2026-12-29 04:27:12] [INFO] No open positions to check.
+[2026-12-29 04:27:13] [INFO] SCAN MODE
+[2026-12-29 04:27:13] [INFO] ──────────────────────────────────────────────────
+[2026-12-29 04:27:13] [INFO] Session: ASIAN | Pairs: USDJPY, XAUUSD
+[2026-12-29 04:27:13] [INFO]   Fetching USDJPY...
+[2026-12-29 04:27:14] [INFO]   Fetching XAUUSD...
+[2026-12-29 04:27:15] [INFO] 
 Signals found: 0
-[2026-12-28 22:44:27] [INFO] No signals this scan — market conditions not met
+[2026-12-29 04:27:15] [INFO] No signals this scan — market conditions not met
