@@ -1,15 +1,7 @@
-[2026-12-30 16:38:37] [INFO] No open positions to check.
-[2026-12-30 16:38:37] [INFO] SCAN MODE
-[2026-12-30 16:38:37] [INFO] ──────────────────────────────────────────────────
-[2026-12-30 16:38:37] [INFO] Session: NEW_YORK | Pairs: EURUSD, GBPUSD, XAUUSD, USDJPY
-[2026-12-30 16:38:37] [INFO]   Fetching EURUSD...
-[2026-12-30 16:38:38] [INFO]   Fetching GBPUSD...
-[2026-12-30 16:38:40] [INFO]   Fetching XAUUSD...
-[2026-12-30 16:38:40] [WARN] Price fetch failed for XAUUSD M15: 'timestamp'
-[2026-12-30 16:38:41] [INFO]   Fetching USDJPY...
-[2026-12-30 16:38:42] [INFO] 
-Signals found: 1
-[2026-12-30 16:38:42] [INFO] 
-  ▶ S5_momentum     USDJPY   BUY  @ 162.38800
-[2026-12-30 16:38:42] [INFO]     SL:9p | TP1:18p | TP2:36p | TP3:54p | RR:2.1:1 | Conf:73%
-[2026-12-30 16:38:42] [INFO]     H1 body 74% | EMA dist 0.1p
+[2026-12-30 22:30:37] [INFO] No open positions to check.
+[2026-12-30 22:30:37] [INFO] SCAN MODE
+[2026-12-30 22:30:37] [INFO] ──────────────────────────────────────────────────
+[2026-12-30 22:30:37] [INFO] Dead zone (22:00-00:00 UTC) — paused
+[2026-12-30 22:30:37] [INFO] 
+Signals found: 0
+[2026-12-30 22:30:37] [INFO] No signals this scan — market conditions not met
