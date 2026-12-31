@@ -1,12 +1,15 @@
-[2026-12-31 10:44:46] [INFO] No open positions to check.
-[2026-12-31 10:44:46] [INFO] SCAN MODE
-[2026-12-31 10:44:46] [INFO] ──────────────────────────────────────────────────
-[2026-12-31 10:44:46] [INFO] Session: LONDON | Pairs: EURUSD, GBPUSD, XAUUSD, EURJPY
-[2026-12-31 10:44:46] [INFO]   Fetching EURUSD...
-[2026-12-31 10:44:48] [INFO]   Fetching GBPUSD...
-[2026-12-31 10:44:49] [INFO]   Fetching XAUUSD...
-[2026-12-31 10:44:50] [WARN] Price fetch failed for XAUUSD M15: 'timestamp'
-[2026-12-31 10:44:50] [INFO]   Fetching EURJPY...
-[2026-12-31 10:44:51] [INFO] 
-Signals found: 0
-[2026-12-31 10:44:51] [INFO] No signals this scan — market conditions not met
+[2026-12-31 18:16:06] [INFO] No open positions to check.
+[2026-12-31 18:16:06] [INFO] SCAN MODE
+[2026-12-31 18:16:06] [INFO] ──────────────────────────────────────────────────
+[2026-12-31 18:16:06] [INFO] Session: NEW_YORK | Pairs: EURUSD, GBPUSD, XAUUSD, USDJPY
+[2026-12-31 18:16:06] [INFO]   Fetching EURUSD...
+[2026-12-31 18:16:08] [INFO]   Fetching GBPUSD...
+[2026-12-31 18:16:09] [INFO]   Fetching XAUUSD...
+[2026-12-31 18:16:10] [WARN] Price fetch failed for XAUUSD M15: 'timestamp'
+[2026-12-31 18:16:11] [INFO]   Fetching USDJPY...
+[2026-12-31 18:16:12] [INFO] 
+Signals found: 1
+[2026-12-31 18:16:12] [INFO] 
+  ▶ S2_mean_rev     EURUSD   BUY  @ 1.05463
+[2026-12-31 18:16:12] [INFO]     SL:10p | TP1:19p | TP2:45p | TP3:48p | RR:2.0:1 | Conf:70%
+[2026-12-31 18:16:12] [INFO]     RSI 22 | BB 12%
